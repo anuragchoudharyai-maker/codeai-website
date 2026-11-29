@@ -7,6 +7,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollToTop from "./components/ScrollToTop";
+import InstituteGallery from "./components/InstituteGallery";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Courses />
       <About />
       <WhyChoose />
+      <InstituteGallery />
       <Contact />
       <Footer />
       <WhatsAppButton />
