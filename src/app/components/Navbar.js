@@ -45,7 +45,7 @@ export default function Navbar() {
             About
           </a>
 
-          <a href="#contact" className="hover:text-cyan-400 transition duration-300">
+          <a href="#gallery" className="hover:text-cyan-400 transition duration-300">\n            Gallery\n          </a>\n\n          <a href="#contact" className="hover:text-cyan-400 transition duration-300">
             Contact
           </a>
 
