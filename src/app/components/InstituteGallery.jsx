@@ -83,7 +83,6 @@ export default function InstituteGallery() {
           <div className="mb-10 text-center">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-sky-400">Photo Gallery</p>
             <h2 className="text-3xl font-bold text-white sm:text-4xl">Moments at <span className="gradient-text">CodeAI</span></h2>
-            <p className="mt-4 text-slate-300">Explore all {photos.length} photos from our institute.</p>
           </div>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">
             {photos.map((photo, index) => (
