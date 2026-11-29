@@ -3,6 +3,9 @@
 import { useEffect, useState } from "react";
 
 const photos = [
+  "codeai-gallery-01.webp",
+  "codeai-gallery-12.webp",
+  "codeai-gallery-13.webp",
   "WhatsApp Image 2026-11-29 at 7.48.50 PM (1).jpeg",
   "WhatsApp Image 2026-11-29 at 7.48.50 PM.jpeg",
   "WhatsApp Image 2026-11-29 at 7.48.51 PM (1).jpeg",
