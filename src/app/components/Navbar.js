@@ -97,7 +97,7 @@ export default function Navbar() {
             About
           </a>
 
-          <a
+          <a\n            href="#gallery"\n            className="block px-6 py-4 hover:bg-slate-800"\n            onClick={() => setMenuOpen(false)}\n          >\n            Gallery\n          </a>\n\n          <a
             href="#contact"
             className="block px-6 py-4 hover:bg-slate-800"
             onClick={() => setMenuOpen(false)}
